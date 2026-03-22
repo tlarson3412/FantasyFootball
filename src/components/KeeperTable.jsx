@@ -8,6 +8,13 @@ const positionClassNames = {
 function KeeperTable({ keepers, teamsById }) {
   return (
     <div className="keeper-table-wrap">
+      <div className="keeper-table-wrap__header">
+        <div>
+          <p className="eyebrow">Scoreboard View</p>
+          <h2>League Keeper Sheet</h2>
+        </div>
+        <span className="status-pill status-pill--outline">{keepers.length} Players</span>
+      </div>
       <table className="keeper-table">
         <thead>
           <tr>
@@ -31,7 +38,12 @@ function KeeperTable({ keepers, teamsById }) {
                   </div>
                 </div>
               </td>
-              <td>{teamsById[keeper.teamId]?.owner}</td>
+              <td>
+                <div className="table-owner-cell">
+                  <strong>{teamsById[keeper.teamId]?.owner}</strong>
+                  <span>Team captain</span>
+                </div>
+              </td>
               <td>
                 <span className={positionClassNames[keeper.position] || 'badge'}>{keeper.position}</span>
               </td>

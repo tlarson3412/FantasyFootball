@@ -9,7 +9,7 @@ function HomePage() {
     <div className="page-stack">
       <section className="hero-panel">
         <div className="hero-panel__content">
-          <p className="eyebrow">Commissioner Hub</p>
+          <p className="eyebrow">Playground Commissioner Desk</p>
           <h1>{leagueMeta.leagueName}</h1>
           <p className="hero-panel__tagline">{leagueMeta.tagline}</p>
           <p className="hero-panel__description">{leagueMeta.description}</p>
@@ -23,7 +23,7 @@ function HomePage() {
           </div>
         </div>
         <SectionCard
-          eyebrow="Latest Update"
+          eyebrow="Latest Whistle"
           title={leagueMeta.commissionerUpdate.title}
           description={`${leagueMeta.commissioner} • ${leagueMeta.commissionerUpdate.date}`}
           className="update-card"
@@ -40,7 +40,7 @@ function HomePage() {
 
       <section className="content-grid">
         <SectionCard
-          eyebrow="Quick Links"
+          eyebrow="Field Map"
           title="Everything managers need before draft day"
           description="The site is data-driven so each page stays easy to update without touching layout code."
         >
@@ -55,7 +55,7 @@ function HomePage() {
         </SectionCard>
 
         <SectionCard
-          eyebrow="League Overview"
+          eyebrow="Scout Report"
           title="Built for a low-maintenance season refresh"
           description="Keep the front page focused on the league essentials and point everyone to the detail pages."
         >

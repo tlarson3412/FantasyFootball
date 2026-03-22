@@ -13,6 +13,8 @@ function App() {
     <div className="app-shell">
       <div className="background-glow background-glow-left" />
       <div className="background-glow background-glow-right" />
+      <div className="background-mark background-mark--sun" />
+      <div className="background-mark background-mark--chalk" />
       <Navbar leagueName={leagueMeta.leagueName} currentSeason={leagueMeta.currentSeason} />
       <main className="page-shell">
         <Routes>

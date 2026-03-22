@@ -36,7 +36,7 @@ function KeepersPage() {
   return (
     <div className="page-stack">
       <SectionCard
-        eyebrow="Keeper Tracker"
+        eyebrow="Sticker Binder"
         title="Retention windows for every team"
         description="Filter by roster, position, eligibility, and years remaining without relying on external data or player headshots."
       >
@@ -56,7 +56,7 @@ function KeepersPage() {
         </div>
       </SectionCard>
 
-      <SectionCard title="Filters" description={`Showing ${filteredKeepers.length} of ${keepers.length} keepers`}>
+      <SectionCard title="Lineup Controls" description={`Showing ${filteredKeepers.length} of ${keepers.length} keepers`}>
         <div className="filters-grid">
           <label className="filter-control">
             <span>Team</span>

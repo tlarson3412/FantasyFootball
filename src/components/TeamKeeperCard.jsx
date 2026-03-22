@@ -14,6 +14,7 @@ function TeamKeeperCard({ keeper, team }) {
 
   return (
     <article className="team-keeper-card">
+      <p className="team-keeper-card__label">Keeper Card</p>
       <div className="team-keeper-card__top">
         <div className="player-avatar player-avatar--large">{initials}</div>
         <div>

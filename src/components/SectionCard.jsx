@@ -8,7 +8,7 @@ function SectionCard({ eyebrow, title, description, children, className = '' }) 
           {description ? <p className="section-card__description">{description}</p> : null}
         </header>
       )}
-      {children}
+      <div className="section-card__body">{children}</div>
     </section>
   );
 }

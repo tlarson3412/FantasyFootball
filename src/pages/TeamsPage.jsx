@@ -6,7 +6,7 @@ function TeamsPage() {
   return (
     <div className="page-stack">
       <SectionCard
-        eyebrow="Teams"
+        eyebrow="Clubhouse"
         title="Owner snapshots"
         description="A simple league directory with just enough context for current bragging rights."
       />
